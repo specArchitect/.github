@@ -12,7 +12,7 @@ Currently available for ChatGPT on Linux.
 
 [Source code](https://github.com/specArchitect/specShell) · [Download](https://github.com/specArchitect/specShell/releases/latest) · [Feedback](https://github.com/specArchitect/specShell/issues)
 
-### <img align="absmiddle" width="32" height="32" alt="specKitten icon" src="https://github.com/user-attachments/assets/49a6ba94-6a40-4b39-b631-04fef485c5c4" /> [specKitten](https://github.com/specArchitect/specKitten)
+### <img align="absmiddle" width="32" height="32" alt="specKitten icon" src="https://github.com/specArchitect/specKitten/blob/main/branding/speckitten.svg" /> [specKitten](https://github.com/specArchitect/specKitten)
 
 An unofficial Proton Lumo desktop edition for Linux. A cleaner look, extra windows, handy shortcuts and a sandboxed developer toolbox.
 
